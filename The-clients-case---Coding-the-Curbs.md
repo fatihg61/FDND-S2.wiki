@@ -9,11 +9,14 @@ Welkom op de wiki van sprint 2 The client case Coding the curbs. Via deze wiki z
 
 ### 1. Analyse
 
+Tijdens het analyseren kregen we een case van de client. We moesten aan de hand daarvan een moment hebben voor briefinf/debriefing waardoor de beter de wensen van onze opdrachtgever kunnen opstellen.
+
+[Debriefing-CodingtheCurb.docx](https://github.com/fatihg61/the-client-case/files/9855434/Debriefing-CodingtheCurb.docx)
 
 
 ### 2. Ontwerpen
 
-
+Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehanteerd gezien meeste eindgebruikers meestal 1 van deze device's gebruikt. 
 
 ### 3.Bouwen
 
