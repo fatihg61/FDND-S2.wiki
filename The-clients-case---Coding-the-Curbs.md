@@ -46,7 +46,9 @@ Nog een code die ik wil laten zien is die voor de geïntrigeerde google maps.
 
 ### 5.Integreren
 
+We hebben alle aanpassingen van de website geïntegreerd naar Github. Met behulp van commits hebben we die gepushed naar de main branch om alle veranderingen door te voeren. Nadat de code klaar was, hebben we de link van de site getest met Github pages en die werkte zoals behoren.
 
+Dit is de live-url: fg-ctc-clientcase.student.fdnd.nl
 
 ### 6.Testen
 
