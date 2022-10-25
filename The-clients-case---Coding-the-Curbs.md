@@ -28,3 +28,4 @@ Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehante
 
 ### 6.Testen
 
+Tijdens het testen heb ik getest of alle functionaliteiten werken. Ik heb ook al een groepsgenoot gevraagd om dubbel te checken zodat er vanaf buiten ook gecontroleerd is. 
