@@ -9,7 +9,7 @@ Welkom op de wiki van sprint 2 The client case Coding the curbs. Via deze wiki z
 
 ### 1. Analyse
 
-Tijdens het analyseren kregen we een case van de client. We moesten aan de hand daarvan een moment hebben voor briefinf/debriefing waardoor de beter de wensen van onze opdrachtgever kunnen opstellen.
+Tijdens het analyseren kregen we een case(user story) van de client. Mijn user story heb ik de opdracht om voor de eindgebruiker een pagina te creëren waar in gezien kan worden waar allemaal een smart zone is zodat de persoon daar kan parkeren of laden/lossen. We moesten aan de hand daarvan(user story) een moment hebben voor briefinf/debriefing waardoor we beter de wensen van onze opdrachtgever kunnen opstellen.
 
 [Debriefing-CodingtheCurb.docx](https://github.com/fatihg61/the-client-case/files/9855434/Debriefing-CodingtheCurb.docx)
 
