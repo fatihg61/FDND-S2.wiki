@@ -18,6 +18,10 @@ Tijdens het analyseren kregen we een case(user story) van de client. Mijn user s
 
 Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehanteerd gezien meeste eindgebruikers meestal 1 van deze device's gebruikt. Aan de hand van schetsen en figma heb ik uiteindelijk een HiFi concept gemaakt die ik ga uitwerken bij de volgende stap.
 
+![image](https://user-images.githubusercontent.com/112856020/198124040-0f1d08cb-1b7a-4bb2-a990-a98dbab4fc4c.png)
+
+![image](https://user-images.githubusercontent.com/112856020/198123839-14aae819-31a7-49af-aaf0-486f7b6c122e.png)
+
 ![image](https://user-images.githubusercontent.com/112856020/198122391-d9c36a54-97b7-4edd-8c2d-d29ad52253c8.png)
 
 ### 3.Bouwen
@@ -55,3 +59,9 @@ Dit is de live-url: fg-ctc-clientcase.student.fdnd.nl
 ### 6.Testen
 
 Tijdens het testen heb ik getest of alle functionaliteiten werken. Ik heb ook al een groepsgenoot gevraagd om dubbel te checken zodat er vanaf buiten ook gecontroleerd is. 
+
+![image](https://user-images.githubusercontent.com/112856020/198124314-b1401b6d-0d3c-41e8-9853-9f2559011899.png)
+![image](https://user-images.githubusercontent.com/112856020/198124460-b49c7c33-12ba-4538-a627-9f61646a07d6.png)
+![image](https://user-images.githubusercontent.com/112856020/198124507-d2b99cad-be05-4f98-892a-b3369dd799e8.png)
+
+
