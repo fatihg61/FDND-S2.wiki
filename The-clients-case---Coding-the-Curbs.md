@@ -50,13 +50,13 @@ Nog een code die ik wil laten zien is die voor de geïntrigeerde google maps.
 <iframe src="https://www.google.com/maps/d/embed?mid=1gqmyNn7os6ZzXyRZrCr-Cp2dyEiJAw8&ehbc=2E312F" width="100%" height="542"></iframe>
 ```
 
-### 5.Integreren
+### 4.Integreren
 
 We hebben alle aanpassingen van de website geïntegreerd naar Github. Met behulp van commits hebben we die gepushed naar de main branch om alle veranderingen door te voeren. Nadat de code klaar was, hebben we de link van de site getest met Github pages en die werkte zoals behoren.
 
 Dit is de live-url: fg-ctc-clientcase.student.fdnd.nl
 
-### 6.Testen
+### 5.Testen
 
 Tijdens het testen heb ik getest of alle functionaliteiten werken. Ik heb ook al een groepsgenoot gevraagd om dubbel te checken zodat er vanaf buiten ook gecontroleerd is. 
 
