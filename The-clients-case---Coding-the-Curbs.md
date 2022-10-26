@@ -18,6 +18,8 @@ Tijdens het analyseren kregen we een case(user story) van de client. Mijn user s
 
 Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehanteerd gezien meeste eindgebruikers meestal 1 van deze device's gebruikt. Aan de hand van schetsen en figma heb ik uiteindelijk een HiFi concept gemaakt die ik ga uitwerken bij de volgende stap.
 
+![image](https://user-images.githubusercontent.com/112856020/198122391-d9c36a54-97b7-4edd-8c2d-d29ad52253c8.png)
+
 ### 3.Bouwen
 
 Tijdens het bouwen heb ik zo veel mogelijk gebruik gemaakt van een responsive design zo dat ik tegelijk voor desktop en mobile ready ben. Voor de website heb ik gebruik gemaakt van de basis principe die ik heb geleerd voor HTML en CSS. Ik heb ook JS voor de menu knop gebruikt.
