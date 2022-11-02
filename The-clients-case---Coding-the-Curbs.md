@@ -28,6 +28,7 @@ Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehante
 
 Tijdens het bouwen heb ik zo veel mogelijk gebruik gemaakt van een responsive design zo dat ik tegelijk voor desktop en mobile ready ben. Voor de website heb ik gebruik gemaakt van de basis principe die ik heb geleerd voor HTML en CSS. Ik heb ook JS voor de menu knop gebruikt.
 
+#### javascript voorbeeld
 ```js
 const doc = document;
 const menuOpen = doc.querySelector(".menu");
@@ -45,8 +46,12 @@ menuClose.addEventListener("click", () => {
 
 Dit is de JS code voor de mobile menu knop. De bedoeling is dat de menu een overlay doet over de scherm zodat het mooi der uit ziet.
 
+![image](https://user-images.githubusercontent.com/112856020/198124507-d2b99cad-be05-4f98-892a-b3369dd799e8.png)
+Zo ziet het overlay menu der uit
+
+#### Google Maps
 Nog een code die ik wil laten zien is die voor de geïntrigeerde google maps.
-```
+```html
 <iframe src="https://www.google.com/maps/d/embed?mid=1gqmyNn7os6ZzXyRZrCr-Cp2dyEiJAw8&ehbc=2E312F" width="100%" height="542"></iframe>
 ```
 
@@ -62,6 +67,5 @@ Tijdens het testen heb ik getest of alle functionaliteiten werken. Ik heb ook al
 
 ![image](https://user-images.githubusercontent.com/112856020/198124314-b1401b6d-0d3c-41e8-9853-9f2559011899.png)
 ![image](https://user-images.githubusercontent.com/112856020/198124460-b49c7c33-12ba-4538-a627-9f61646a07d6.png)
-![image](https://user-images.githubusercontent.com/112856020/198124507-d2b99cad-be05-4f98-892a-b3369dd799e8.png)
 
 
