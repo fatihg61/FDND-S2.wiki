@@ -28,7 +28,7 @@ Tijdens het ontwerpen van het product heb ik als focus desktop en mobile gehante
 
 Tijdens het bouwen heb ik zo veel mogelijk gebruik gemaakt van een responsive design zo dat ik tegelijk voor desktop en mobile ready ben. Voor de website heb ik gebruik gemaakt van de basis principe die ik heb geleerd voor HTML en CSS. Ik heb ook JS voor de menu knop gebruikt.
 
-```
+```js
 const doc = document;
 const menuOpen = doc.querySelector(".menu");
 const menuClose = doc.querySelector(".close");
